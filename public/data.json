@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1001,
+    "title": "Missing Order Confirmation Email",
+    "description": "Customer placed an order but didn't receive a confirmation email even though payment succeeded.",
+    "customer": "John Doe",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "1/16/2025"
+  },
+  {
+    "id": 1002,
+    "title": "Payment Charged Twice",
+    "description": "Customer was charged twice for the same order and needs a refund for the duplicate transaction.",
+    "customer": "Sarah Miller",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "1/17/2025"
+  },
+  {
+    "id": 1003,
+    "title": "Unable to Reset Password",
+    "description": "Customer tried multiple times to reset their password but never received the reset email.",
+    "customer": "Michael Brown",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "1/18/2025"
+  },
+  {
+    "id": 1004,
+    "title": "Delayed Shipping Update",
+    "description": "Customer has not received tracking information even though the product was shipped 3 days ago.",
+    "customer": "Emily Johnson",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "1/19/2025"
+  },
+  {
+    "id": 1005,
+    "title": "Mobile App Login Failure",
+    "description": "Customer cannot log in using the mobile app, even though credentials work on the website.",
+    "customer": "David Wilson",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "1/20/2025"
+  },
+  {
+    "id": 1006,
+    "title": "Incorrect Invoice Details",
+    "description": "Invoice generated for the customer shows incorrect billing address and needs correction.",
+    "customer": "Sophia Martinez",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "1/21/2025"
+  },
+  {
+    "id": 1007,
+    "title": "Coupon Code Not Working",
+    "description": "Customer tried applying a valid coupon code during checkout but received an invalid error.",
+    "customer": "James Anderson",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "1/22/2025"
+  },
+  {
+    "id": 1008,
+    "title": "Wrong Item Delivered",
+    "description": "Customer ordered a laptop but received a tablet instead, requesting replacement immediately.",
+    "customer": "Olivia Taylor",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "1/23/2025"
+  },
+  {
+    "id": 1009,
+    "title": "Refund Not Processed",
+    "description": "Customer requested a refund two weeks ago but the amount has not been credited yet.",
+    "customer": "William Thomas",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "1/24/2025"
+  },
+  {
+    "id": 1010,
+    "title": "Website Loading Slowly",
+    "description": "Customer reports that the website takes more than 15 seconds to load on desktop.",
+    "customer": "Ava White",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "1/25/2025"
+  }
+]
